@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>todo-list</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="top-bar">
+    <span class="close">✕</span>
+    <h2>todo-list</h2>
+    <span class="menu">⋯</span>
+  </div>
+
+  <!-- TITLE -->
+  <h1 class="logo">to<span>.</span>do<span>_</span></h1>
+  <p class="subtitle">// gerencie suas tarefas com eficiência</p>
+
+  <!-- INPUT -->
+  <div class="input-area">
+    <input type="text" id="inputTarefa" placeholder="nova tarefa...">
+    <button onclick="criarTarefa()">+</button>
+  </div>
+
+  <!-- FILTROS -->
+  <div class="filters">
+    <button class="active" onclick="definirFiltro('todas', this)">todas</button>
+    <button onclick="definirFiltro('pendentes', this)">pendentes</button>
+    <button onclick="definirFiltro('concluidas', this)">concluídas</button>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats" id="stats"></div>
+
+  <!-- LISTA -->
+  <div id="lista" class="task-list"></div>
+
+  <!-- LIMPAR -->
+  <button class="clear-btn" id="btnLimpar" onclick="limparConcluidas()">
+    🗑 limpar concluídas
+  </button>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
